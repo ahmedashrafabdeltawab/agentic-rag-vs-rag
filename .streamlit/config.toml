@@ -1,0 +1,16 @@
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "dark"
+primaryColor = "#c084fc"
+backgroundColor = "#17141f"
+secondaryBackgroundColor = "#231e30"
+textColor = "#f0ebfa"
+font = "Sora:https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&display=swap"
+headingFont = "Sora:https://fonts.googleapis.com/css2?family=Sora:wght@600;700&display=swap"
+baseRadius = "large"
+chartCategoricalColors = ["#c084fc", "#67e8f9"]
